@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-27T23:16:11Z",
+  "generated": "2026-11-28T22:03:03Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-09-28",
-    "end": "2026-11-27"
+    "start": "2026-09-29",
+    "end": "2026-11-28"
   },
   "advisories": [
     {
@@ -73,17 +73,6 @@
       "date": "2026-10-05"
     },
     {
-      "site": "Green Lake (Duck Island Launch)",
-      "county": "King",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 1.72,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-09-28"
-    },
-    {
       "site": "Echo Lake Beach",
       "county": "King",
       "lat": null,
@@ -100,10 +89,10 @@
       "lat": null,
       "lon": null,
       "toxin": "Microcystin",
-      "value": 12.2,
+      "value": 0.5,
       "unit": "ug/L",
-      "category": "danger",
-      "date": "2026-09-28"
+      "category": "caution",
+      "date": "2026-11-01"
     },
     {
       "site": "Lake Wilderness Beach",
@@ -181,17 +170,6 @@
       "unit": "ug/L",
       "category": "danger",
       "date": "2026-10-05"
-    },
-    {
-      "site": "Silver Lake",
-      "county": "Pierce",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 2.8,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-09-28"
     },
     {
       "site": "Spanaway Lake",
