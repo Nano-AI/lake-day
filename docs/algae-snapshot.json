@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-28T22:03:03Z",
+  "generated": "2026-11-29T22:03:35Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-09-29",
-    "end": "2026-11-28"
+    "start": "2026-09-30",
+    "end": "2026-11-29"
   },
   "advisories": [
     {
@@ -38,17 +38,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Duck Lake",
-      "county": "Grays Harbor",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 6.0,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-09-29"
     },
     {
       "site": "Lone Lake",
