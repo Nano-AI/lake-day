@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-29T22:03:35Z",
+  "generated": "2026-12-01T05:34:38Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-09-30",
-    "end": "2026-11-29"
+    "start": "2026-10-02",
+    "end": "2026-12-01"
   },
   "advisories": [
     {
@@ -181,17 +181,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-10-13"
-    },
-    {
-      "site": "Wapato Lake",
-      "county": "Pierce",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 3.0,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-01"
     },
     {
       "site": "Pass Lake",
