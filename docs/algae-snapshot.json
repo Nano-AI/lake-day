@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-05T22:12:06Z",
+  "generated": "2026-12-06T22:17:08Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-06",
-    "end": "2026-12-05"
+    "start": "2026-10-07",
+    "end": "2026-12-06"
   },
   "advisories": [
     {
@@ -324,17 +324,6 @@
       "unit": "ug/L",
       "category": "danger",
       "date": "2026-11-17"
-    },
-    {
-      "site": "Casey Pond",
-      "county": "Walla Walla",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 7.39,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-06"
     },
     {
       "site": "McNary Slough",
