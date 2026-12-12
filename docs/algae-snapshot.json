@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-11T07:29:30Z",
+  "generated": "2026-12-12T07:26:03Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-12",
-    "end": "2026-12-11"
+    "start": "2026-10-13",
+    "end": "2026-12-12"
   },
   "advisories": [
     {
@@ -95,17 +95,6 @@
       "date": "2026-10-18"
     },
     {
-      "site": "Lake Wilderness",
-      "county": "King",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 4.01,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-12"
-    },
-    {
       "site": "Spearfish Lake",
       "county": "Klickitat",
       "lat": null,
@@ -115,17 +104,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Seabreeze Lake",
-      "county": "Pacific",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 6.39,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-12"
     },
     {
       "site": "Bay Lake",
@@ -260,17 +238,6 @@
       "date": "2026-10-19"
     },
     {
-      "site": "Black Lake",
-      "county": "Thurston",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 1.41,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-12"
-    },
-    {
       "site": "Clear Lake",
       "county": "Thurston",
       "lat": null,
@@ -324,17 +291,6 @@
       "unit": "ug/L",
       "category": "danger",
       "date": "2026-11-17"
-    },
-    {
-      "site": "McNary Slough",
-      "county": "Walla Walla",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 1.21,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-12"
     }
   ]
 }
