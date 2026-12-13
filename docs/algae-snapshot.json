@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12T07:26:03Z",
+  "generated": "2026-12-13T05:51:43Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-13",
-    "end": "2026-12-12"
+    "start": "2026-10-14",
+    "end": "2026-12-13"
   },
   "advisories": [
     {
@@ -62,17 +62,6 @@
       "date": "2026-10-19"
     },
     {
-      "site": "Echo Lake Beach",
-      "county": "King",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 2.78,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-13"
-    },
-    {
       "site": "Cottage Lake",
       "county": "King",
       "lat": null,
@@ -106,17 +95,6 @@
       "date": "2026-11-16"
     },
     {
-      "site": "Bay Lake",
-      "county": "Pierce",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 14.8,
-      "unit": "ug/L",
-      "category": "danger",
-      "date": "2026-10-13"
-    },
-    {
       "site": "Lake Kapowsin",
       "county": "Pierce",
       "lat": null,
@@ -148,17 +126,6 @@
       "unit": "ug/L",
       "category": "danger",
       "date": "2026-11-02"
-    },
-    {
-      "site": "Tanwax Lake",
-      "county": "Pierce",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.916,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-13"
     },
     {
       "site": "Pass Lake",
