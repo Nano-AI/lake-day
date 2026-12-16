@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-14T05:28:33Z",
+  "generated": "2026-12-16T07:18:03Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-15",
-    "end": "2026-12-14"
+    "start": "2026-10-17",
+    "end": "2026-12-16"
   },
   "advisories": [
     {
@@ -93,6 +93,17 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
+    },
+    {
+      "site": "Seabreeze Lake",
+      "county": "Pacific",
+      "lat": null,
+      "lon": null,
+      "toxin": "Microcystin",
+      "value": 6.5,
+      "unit": "ug/L",
+      "category": "caution",
+      "date": "2026-12-07"
     },
     {
       "site": "Lake Kapowsin",
