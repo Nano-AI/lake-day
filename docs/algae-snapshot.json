@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-17T19:34:20Z",
+  "generated": "2026-12-18T19:33:46Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-18",
-    "end": "2026-12-17"
+    "start": "2026-10-19",
+    "end": "2026-12-18"
   },
   "advisories": [
     {
@@ -78,10 +78,10 @@
       "lat": null,
       "lon": null,
       "toxin": "Microcystin",
-      "value": 370.0,
+      "value": 0.791,
       "unit": "ug/L",
-      "category": "danger",
-      "date": "2026-10-18"
+      "category": "caution",
+      "date": "2026-11-03"
     },
     {
       "site": "Spearfish Lake",
