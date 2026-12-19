@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-18T19:33:46Z",
+  "generated": "2026-12-19T19:00:48Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-19",
-    "end": "2026-12-18"
+    "start": "2026-10-20",
+    "end": "2026-12-19"
   },
   "advisories": [
     {
@@ -38,28 +38,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Lone Lake",
-      "county": "Island",
-      "lat": null,
-      "lon": null,
-      "toxin": "Anatoxin-a",
-      "value": 1.03,
-      "unit": "ug/L",
-      "category": "danger",
-      "date": "2026-10-19"
-    },
-    {
-      "site": "Lone Lake",
-      "county": "Island",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.362,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-19"
     },
     {
       "site": "Cottage Lake",
@@ -205,28 +183,6 @@
       "date": "2026-10-20"
     },
     {
-      "site": "Sunday Lake",
-      "county": "Snohomish",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.45,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-19"
-    },
-    {
-      "site": "Clear Lake",
-      "county": "Thurston",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 4.29,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-19"
-    },
-    {
       "site": "Deep Lake",
       "county": "Thurston",
       "lat": null,
@@ -243,10 +199,10 @@
       "lat": null,
       "lon": null,
       "toxin": "Microcystin",
-      "value": 10.1,
+      "value": 2.92,
       "unit": "ug/L",
-      "category": "danger",
-      "date": "2026-10-19"
+      "category": "caution",
+      "date": "2026-11-03"
     },
     {
       "site": "Offutt Lake",
