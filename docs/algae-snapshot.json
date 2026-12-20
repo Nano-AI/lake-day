@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-19T19:00:48Z",
+  "generated": "2026-12-20T19:07:43Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-20",
-    "end": "2026-12-19"
+    "start": "2026-10-21",
+    "end": "2026-12-20"
   },
   "advisories": [
     {
@@ -159,28 +159,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Picnic Point Lake",
-      "county": "Snohomish",
-      "lat": null,
-      "lon": null,
-      "toxin": "Anatoxin-a",
-      "value": 0.081,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-20"
-    },
-    {
-      "site": "Picnic Point Lake",
-      "county": "Snohomish",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.32,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-20"
     },
     {
       "site": "Deep Lake",
