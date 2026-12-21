@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-20T19:07:43Z",
+  "generated": "2026-12-21T22:25:55Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-10-21",
-    "end": "2026-12-20"
+    "start": "2026-10-22",
+    "end": "2026-12-21"
   },
   "advisories": [
     {
@@ -159,17 +159,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Deep Lake",
-      "county": "Thurston",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.628,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-10-21"
     },
     {
       "site": "Lake Lawrence",
