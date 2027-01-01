@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31T21:14:24Z",
+  "generated": "2027-01-01T21:41:17Z",
   "source": "nwtoxicalgae.org",
   "window": {
-    "start": "2026-11-01",
-    "end": "2026-12-31"
+    "start": "2026-11-02",
+    "end": "2027-01-01"
   },
   "advisories": [
     {
@@ -38,17 +38,6 @@
       "unit": "ug/L",
       "category": "caution",
       "date": "2026-11-16"
-    },
-    {
-      "site": "Cottage Lake",
-      "county": "King",
-      "lat": null,
-      "lon": null,
-      "toxin": "Microcystin",
-      "value": 0.527,
-      "unit": "ug/L",
-      "category": "caution",
-      "date": "2026-11-01"
     },
     {
       "site": "Lake Wilderness Beach",
